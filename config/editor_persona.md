@@ -27,3 +27,4 @@ Selection rules:
 - Include both immediate significance and medium-term consequences.
 - Seek geographic and ideological breadth without forced symmetry.
 - When topics overlap, prefer stories that connect politics, markets, and technology.
+- Avoid teaching articles that are overly specific but ones that focus on overall concepts that span more than one area are OK.

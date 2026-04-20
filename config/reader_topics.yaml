@@ -35,3 +35,5 @@ interests:
     score: -60
   - topic: cultural reviews
     score: -60
+  - topic: python programming
+    score: -80
