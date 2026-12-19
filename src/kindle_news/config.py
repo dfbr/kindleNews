@@ -38,12 +38,12 @@ class DedupeConfig:
 @dataclass(slots=True)
 class AIConfig:
     provider: str = "openai"
-    model: str = "gpt-4.1-mini"
+    model: str = "gpt-6-luna"
     max_input_tokens: int = 200000
-    max_output_tokens: int = 2000
+    max_output_tokens: int = 4000
     max_cost_usd: float = 1.0
-    input_cost_per_1m: float = 0.4
-    output_cost_per_1m: float = 1.6
+    input_cost_per_1m: float = 0.10
+    output_cost_per_1m: float = 0.50
     allow_heuristic_fallback: bool = False
     max_retries: int = 2
     repair_invalid_json_once: bool = True

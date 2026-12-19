@@ -27,12 +27,12 @@ dedupe:
 
 ai:
   provider: openai
-  model: gpt-4.1-mini
+  model: gpt-6-luna
   max_input_tokens: 200000
-  max_output_tokens: 2000
+  max_output_tokens: 4000
   max_cost_usd: 1.0
-  input_cost_per_1m: 0.4
-  output_cost_per_1m: 1.6
+  input_cost_per_1m: 0.10
+  output_cost_per_1m: 0.50
   allow_heuristic_fallback: true
   ranking_prompt_file: config/prompts/ranking_prompt.txt
 
